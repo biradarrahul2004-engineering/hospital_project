@@ -1,0 +1,27 @@
+<h2>Patient Dashboard</h2>
+
+<a href="/hospital_form">Add New Patient</a>
+<br><br>
+
+<table border="1">
+<tr>
+    <th>S No.</th>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Gender</th>
+    <th>Disease</th>
+    <th>Patient Number</th>
+</tr>
+
+{% for patient in patients %}
+<tr>
+    <td>{{ loop.index }}</td>
+    <td>{{ patient[0] }}</td>
+    <td>{{ patient[1] }}</td>
+    <td>{{ patient[2] }}</td>
+    <td>{{ patient[3] }}</td>
+    <td>{{ patient[4] }}</td>
+</tr>
+{% endfor %}
+
+</table>

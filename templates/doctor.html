@@ -1,0 +1,24 @@
+<h2>Doctor View - Patient {{ index + 1 }} of {{ total }}</h2>
+
+<table border="1">
+<tr>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Gender</th>
+    <th>Disease</th>
+    <th>Patient Number</th>
+</tr>
+
+<tr>
+    <td>{{ patient[0] }}</td>
+    <td>{{ patient[1] }}</td>
+    <td>{{ patient[2] }}</td>
+    <td>{{ patient[3] }}</td>
+    <td>{{ patient[4] }}</td>
+</tr>
+
+</table>
+
+<br><br>
+
+<a href="/doctor/{{ index + 1 }}">Next Patient</a>
